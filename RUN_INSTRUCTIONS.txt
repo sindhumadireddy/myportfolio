@@ -1,0 +1,21 @@
+How to run this portfolio
+
+1) Open terminal in this folder:
+   cd my-portfolio
+
+2) Install dependencies:
+   npm install
+
+3) Run locally:
+   npm run dev
+
+4) Open the URL shown in terminal, usually:
+   http://localhost:5173
+
+5) Build for deployment:
+   npm run build
+
+6) Deploy to GitHub Pages if configured:
+   npm run deploy
+
+Note: This is a Vite React project, so use npm run dev, not npm start.
