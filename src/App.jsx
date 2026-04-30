@@ -22,9 +22,7 @@ const PROFILE = {
 
 const roleFocus = [
   "Open to Java Full Stack Roles",
-  "Backend / Spring Boot Engineering",
-  "Angular + React Enterprise UI",
-  "Cloud-Native Microservices",
+
 ];
 
 const summaryCards = [
@@ -52,7 +50,7 @@ const skills = [
   },
   {
     group: "Backend",
-    items: ["Java", "Java 17", "Spring Boot", "Spring MVC", "Spring Security", "Node.js", "REST APIs", "Microservices", "Hibernate", "JPA"],
+    items: ["Java", "Spring Boot", "Spring MVC", "Spring Security", "Node.js", "REST APIs", "Microservices", "Hibernate", "JPA"],
   },
   {
     group: "Cloud & DevOps",
@@ -242,7 +240,7 @@ export default function App() {
       <section ref={experienceRef} className="section section-offset">
         <SectionHeader
           eyebrow="Experience"
-          title="Real company experience across banking, automotive, retail, and technology services."
+          title="Worked across banking, automotive, retail, and technology services."
         />
         <div className="timeline">
           {experience.map((job) => (
@@ -267,7 +265,7 @@ export default function App() {
       </section>
 
       <section ref={skillsRef} className="section section-offset">
-        <SectionHeader eyebrow="Skills" title="Technology stack aligned to Java Full Stack, backend, cloud, and enterprise UI roles." />
+        <SectionHeader eyebrow="Skills" />
         <div className="skills-grid">
           {skills.map((skill) => (
             <article className="skill-card" key={skill.group}>
@@ -298,8 +296,7 @@ export default function App() {
       <section ref={contactRef} className="contact section-offset">
         <div>
           <p className="contact-eyebrow">Contact</p>
-          <h2>Open to Java Full Stack Roles.</h2>
-          <span>Java • Spring Boot • Angular • React • AWS/GCP • Microservices</span>
+        
         </div>
         <div className="contact-actions">
           <a className="primary-btn" href={`mailto:${PROFILE.email}`}>Email Me</a>
