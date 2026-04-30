@@ -7,7 +7,7 @@ const PROFILE = {
   location: "Texas, United States",
   phone: "(346) 537-8178",
   email: "sindhudev.in4@gmail.com",
-  linkedin: "https://linkedin.com/in/sindhu234",
+  linkedin: "https://linkedin.com",
   resumeUrl: "./Resume.pdf",
   headline:
     "8+ years of experience delivering enterprise applications across banking, automotive, retail, and technology services with strong ownership across Java backend, Angular/React UI, cloud delivery, and production support.",
